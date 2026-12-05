@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+logs/*
+!logs/.gitkeep
+
+target/
+dbt_packages/
+.DS_Store
