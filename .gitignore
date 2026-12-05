@@ -9,3 +9,8 @@ logs/*
 target/
 dbt_packages/
 .DS_Store
+
+*.env
+profiles.yml
+target/
+dbt_packages/
