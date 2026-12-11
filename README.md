@@ -215,6 +215,49 @@ October recorded the highest monthly net sales at 10,505,940.
 
 These findings demonstrate how the data warehouse can support business decisions involving sales trends, product performance, customer value, and payment activity.
 
+
+
+### Business Analysis Results
+
+The following screenshots provide visual evidence of the SQL-based business analysis performed using the analytical data warehouse.
+
+#### 1. Overall Business Performance
+
+![Overall Business Performance](screenshots/overall_business_performance.png)
+
+Provides an overview of total orders, total order value, and average order value.
+
+#### 2. Monthly Sales Performance
+
+![Monthly Sales Performance](screenshots/monthly_sales_performance.png)
+
+Shows monthly sales trends, including order volume, units sold, gross sales, discounts, and net sales.
+
+#### 3. Sales Performance by Product Category
+
+![Sales by Product Category](screenshots/sales_by_product_cat.png)
+
+Highlights category-level performance based on units sold, gross sales, discounts, and net sales.
+
+#### 4. Top 10 Customers by Spending
+
+![Top 10 Customers by Spending](screenshots/10_customers_by_spending.png)
+
+Identifies the highest-spending customers and compares their order activity and total spending.
+
+#### 5. Order Status Analysis
+
+![Order Status Analysis](screenshots/order_status_analysis.png)
+
+Examines the distribution of orders across different statuses and their associated order values.
+
+#### 6. Payment Status Analysis
+
+![Payment Status Analysis](screenshots/payment_status_analysis.png)
+
+Analyses payment methods, transaction statuses, transaction volumes, and payment amounts.
+
+
 ## Project Structure
 
 ```text
